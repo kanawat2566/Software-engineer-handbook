@@ -16,6 +16,7 @@
 | 6 | [Communication](./06-communication/) | การสื่อสารและการทำงานร่วมกัน |
 | 7 | [Career Growth](./07-career-growth/) | การพัฒนาอาชีพและสายงาน |
 | 8 | [Best Practices](./08-best-practices/) | แนวทางปฏิบัติที่ดีที่สุด |
+| 9 | [Real-World Scenarios](./09-real-world-scenarios/) | ประสบการณ์จริง: ระบบช้า, Error 500, การสั่งงานน้อง |
 
 ---
 
